@@ -1,0 +1,3 @@
+- How will you handle data persistence?
+- Can multiple users use the app at the same time?
+- Is the UI scalable for future features?

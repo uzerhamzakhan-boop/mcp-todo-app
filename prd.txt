@@ -1,0 +1,5 @@
+Project: Student Task Manager App
+- Users can add, edit, delete tasks
+- Users can mark tasks complete
+- Simple UI with task list
+- Optional: User authentication

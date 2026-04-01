@@ -1,0 +1,4 @@
+- Separate frontend (UI) and backend (logic)
+- Keep task operations in a module
+- Use test files separately
+- Prepare folder for future features

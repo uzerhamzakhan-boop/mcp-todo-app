@@ -1,0 +1,6 @@
+1. Build task list UI
+2. Add task feature
+3. Edit task feature
+4. Delete task feature
+5. Mark task as complete
+6. Optional: Add login/authentication
